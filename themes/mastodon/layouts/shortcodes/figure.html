@@ -3,7 +3,7 @@
         <a href="{{ .Get "link" }}"{{ with .Get "target" }} target="{{ . }}"{{ end }}{{ with .Get "rel" }} rel="{{ . }}"{{ end }}>
     {{- end }}
     {{- if .Get "video" }}
-    <video src="{{ .Get "video" }}" class="rounded-lg shadow-lg" autoplay loop muted>
+    <video src="{{ .Get "video" }}" class="rounded-lg shadow-lg" autoplay loop muted playsinline>
     </video>
     {{- else }}
     <img src="{{ .Get "src" }}" class="rounded-lg shadow-lg"
