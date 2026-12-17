@@ -34,7 +34,7 @@ For apps that want to offer new users to sign up to a server, Mastodon 5 introdu
 
 Since most apps will already implement the latter, it should be relatively easy for them to now also support user sign-ups.
 
-There is one caveat though: When the OAuth flow for the newly signed-up user finishes, said user might not be in a usable state yet. For example, it might be pending validation of the email address. Apps can check for the state of the user using the new [`AccountState` entity](https://docs.joinmastodon.org/entities/Account/#AccountState) that is now included in [`CredentialAccount entities`](https://docs.joinmastodon.org/entities/Account/#CredentialAccount). A new parameter, `allow_functional`, was added to the [`GET /api/v1/accounts/verify_credentials` endpoint](https://docs.joinmastodon.org/methods/accounts/#verify_credentials) to allow this endpoint to still return account data in these circumstances.
+There is one caveat though: When the OAuth flow for the newly signed-up user finishes, said user might not be in a usable state yet. For example, it might be pending validation of the email address. Apps can check for the state of the user using the new [`AccountState` entity](https://docs.joinmastodon.org/entities/Account/#AccountState) that is now included in [`CredentialAccount entities`](https://docs.joinmastodon.org/entities/Account/#CredentialAccount). A new parameter, `allow_nonfunctional`, was added to the [`GET /api/v1/accounts/verify_credentials` endpoint](https://docs.joinmastodon.org/methods/accounts/#verify_credentials) to allow this endpoint to still return account data in these circumstances.
 
 ### New home feed filtering options
 
