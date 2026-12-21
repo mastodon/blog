@@ -1,5 +1,5 @@
 ---
-title: A domain of their own: The City of Blois on Mastodon
+title: The City of Blois on Mastodon
 # subtitle: "A French city in the Loire Valley uses Mastodon to communicate with residents and visitors"
 description: Discover why the French city of Blois decided to set up their own Mastodon server for their public communications, and work with the Mastodon team to host their server for them. 
 date: 2026-12-21
